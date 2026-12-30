@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devdict"
+version = "1.0.0"
+description = "本地离线编程词典：划词即查 Python 标识符的中文说明、签名与读音"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+authors = [{ name = "yosei-restart" }]
+dependencies = [
+    "PySide6==6.11.1",
+    "pynput==1.8.2",
+    "pywin32==312; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = ["pyinstaller>=6.21"]
+
+[project.scripts]
+devdict = "devdict.app:main"
+
+[tool.setuptools]
+packages = ["devdict"]
+
+[tool.setuptools.package-data]
+devdict = ["data/*.jsonl"]
