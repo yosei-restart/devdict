@@ -107,7 +107,7 @@ dist\DevDict\DevDict.exe
 
 | 项 | 规则 |
 |---|---|
-| 版本号 | `devdict/config.py::__version__`（当前 1.0.0） |
+| 版本号 | `devdict/config.py::__version__`（当前 1.0.1） |
 | 发布 | GitHub Release 附 `DevDict-<版本>.zip`，正文写"相对上一版改了什么" |
 | 数据变更 | 词库变了只需重新打包（`devdict/data/` 下的数据文件会被 `build_exe.py` 的 `RUNTIME_DATA` 一起收进 exe，漏一个装机版就静默缺功能） |
 

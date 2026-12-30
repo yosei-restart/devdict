@@ -10,7 +10,7 @@ from logging.handlers import RotatingFileHandler
 from pathlib import Path
 
 APP_NAME = "DevDict"
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 # 配置结构版本。改动「已有字段的默认值」时必须 +1，并在 _migrate 里写对应的迁移，
 # 否则老 settings.json 里的旧值会盖掉新默认（文件优先）。

@@ -2,7 +2,7 @@
 
 ### 取词气泡 — 光标旁浮出一条中文注解，看懂 Python 标识符的含义、参数与读音
 
-[![License](https://img.shields.io/badge/License-%E9%9D%9E%E5%95%86%E4%B8%9A-orange.svg?style=flat-square)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg?style=flat-square&logo=python&logoColor=white)](https://www.python.org) [![PySide6](https://img.shields.io/badge/UI-PySide6%206.11-41CD52.svg?style=flat-square&logo=qt&logoColor=white)](https://doc.qt.io/qtforpython/) [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2B-0078D4.svg?style=flat-square&logo=windows&logoColor=white)](https://www.microsoft.com/windows) [![Offline](https://img.shields.io/badge/%E7%A6%BB%E7%BA%BF-%E9%9B%B6%E8%81%94%E7%BD%91-lightgrey.svg?style=flat-square)](#-隐私与安全) [![Version](https://img.shields.io/badge/Version-1.0.0-blue.svg?style=flat-square)](https://github.com/yosei-restart/devdict/releases)
+[![License](https://img.shields.io/badge/License-%E9%9D%9E%E5%95%86%E4%B8%9A-orange.svg?style=flat-square)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg?style=flat-square&logo=python&logoColor=white)](https://www.python.org) [![PySide6](https://img.shields.io/badge/UI-PySide6%206.11-41CD52.svg?style=flat-square&logo=qt&logoColor=white)](https://doc.qt.io/qtforpython/) [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2B-0078D4.svg?style=flat-square&logo=windows&logoColor=white)](https://www.microsoft.com/windows) [![Offline](https://img.shields.io/badge/%E7%A6%BB%E7%BA%BF-%E9%9B%B6%E8%81%94%E7%BD%91-lightgrey.svg?style=flat-square)](#-隐私与安全) [![Version](https://img.shields.io/badge/Version-1.0.1-blue.svg?style=flat-square)](https://github.com/yosei-restart/devdict/releases)
 
 **划词即查 · 中文释义 · 参数级说明 · IPA 音标 + 中文谐音 · 完全离线**
 
@@ -127,7 +127,7 @@
 
 ### 方式一：直接下载（推荐，零配置）
 
-1. 到 [Releases](https://github.com/yosei-restart/devdict/releases) 下载 `DevDict-v1.0.0-windows-x64.zip`
+1. 到 [Releases](https://github.com/yosei-restart/devdict/releases) 下载 `DevDict-v1.0.1-windows-x64.zip`
 2. 解压到任意目录（不要放在 `C:\Program Files`，那里需要管理员权限）
 3. 双击 `DevDict.exe`，托盘出现图标即启动成功
 4. 随便打开一个编辑器，选中 `sorted`，按 `Ctrl+Alt+1`
